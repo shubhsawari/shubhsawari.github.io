@@ -278,4 +278,4 @@ onAuthStateChanged(auth,async u=>{
   watch(collection(db,'drivers'),s=>{drivers=s.docs.map(d=>({id:d.id,...d.data()}));show($('drivers'),drivers,driverCard)});
   watch(collection(db,'bookings'),s=>{bookings=list(s);paint()});
 });
-</script></body></html>
+</script></body></html><script type="module" src="pay.js"></script>
